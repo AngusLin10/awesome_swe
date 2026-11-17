@@ -37,6 +37,8 @@ https://openhome.cc/zh-tw/pattern
 
 # System Design
 
+https://designed-to-scale.vercel.app
+
 https://www.jiakaobo.com/system_design.html
 
 # Linux
