@@ -16,7 +16,6 @@ https://notes.kamacoder.com/
 
 # OOD
 
-https://www.jiakaobo.com/ood.html
 https://www.sartiano.it/marco/diigo/System%20Design/Grokking%20the%20Object%20Oriented%20Design%20Interview.html
 ### 深入淺出物件導向分析與設計 https://hackmd.io/@RusselCK/OOAD_Note/%2FGuDYCJqmT6uAQ3kg7JqIUA
 ### Design a parking lot https://bytebytego.com/courses/object-oriented-design-interview/design-a-parking-lot
@@ -38,8 +37,6 @@ https://openhome.cc/zh-tw/pattern
 # System Design
 
 https://designed-to-scale.vercel.app
-
-https://www.jiakaobo.com/system_design.html
 
 # Linux
 
