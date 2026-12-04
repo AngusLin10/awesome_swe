@@ -6,6 +6,10 @@ https://byte-sized-algorithms.vercel.app/
 
 https://protocol-explorer-alpha.vercel.app/
 
+# SQL
+
+https://well-structured-queries.vercel.app
+
 # GPU 架構
 
 https://jaso1024.com/mvidia/
@@ -13,6 +17,18 @@ https://jaso1024.com/mvidia/
 # 後端
 
 https://backend-from-first-principle.vercel.app/
+
+# System Design
+
+https://designed-to-scale.vercel.app
+
+# Linux
+
+https://hackmd.io/@sysprog/linux-comic
+
+# Redis (C/C++)
+
+https://build-your-own.org/redis/
 
 # 八股文
 
@@ -37,30 +53,6 @@ https://www.patterns.dev/vanilla
 https://gameprogrammingpatterns.com/contents.html
 
 https://openhome.cc/zh-tw/pattern
-
-# System Design
-
-https://designed-to-scale.vercel.app
-
-# Linux
-
-https://hackmd.io/@sysprog/linux-comic
-
-# Redis (C/C++)
-
-https://build-your-own.org/redis/
-
-# SQL
-
-https://well-structured-queries.vercel.app
-
-# MySQL
-
-《MySQL 是怎样使用的：从零蛋开始学习 MySQL》
-https://www.itshujia.com/books/msyql
-
-《MySQL 是怎样运行的：从根儿上理解 MySQL》
-https://www.itshujia.com/books/mysql
 
 # Other resources
 https://www.explainthis.io/zh-hant/pinthis
