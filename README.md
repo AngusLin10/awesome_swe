@@ -50,6 +50,10 @@ https://hackmd.io/@sysprog/linux-comic
 
 https://build-your-own.org/redis/
 
+# SQL
+
+https://well-structured-queries.vercel.app
+
 # MySQL
 
 《MySQL 是怎样使用的：从零蛋开始学习 MySQL》
