@@ -33,6 +33,8 @@ https://build-your-own.org/redis/
 # 八股文
 
 https://notes.kamacoder.com/
+## C++
+https://notes.kamacoder.com/ke/cpp.html
 
 # OOD
 
