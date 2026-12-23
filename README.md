@@ -34,7 +34,7 @@ https://build-your-own.org/redis/
 
 https://notes.kamacoder.com/
 ## C++
-https://notes.kamacoder.com/ke/cpp.html
+https://notes.kamacoder.com/cpp/
 
 # OOD
 
